@@ -17,10 +17,13 @@
   "author": "Daniel Chamorro",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/danchamorro/pi-agent-toolkit.git",
-    "directory": "packages/prompt-enhancer"
+    "url": "git+https://github.com/danchamorro/pi-prompt-enhancer.git"
   },
   "type": "module",
+  "scripts": {
+    "test": "node --test *.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
   "files": [
     "index.ts",
     "clean.ts"
@@ -33,5 +36,11 @@
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "0.84.0",
+    "@earendil-works/pi-coding-agent": "0.84.0",
+    "@types/node": "^24.10.0",
+    "typescript": "^5.9.3"
   }
 }

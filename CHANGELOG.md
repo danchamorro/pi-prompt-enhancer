@@ -16,6 +16,9 @@ This project uses [Semantic Versioning](https://semver.org/).
   `@earendil-works/*` for Pi 0.74.0 and newer.
 - Updated the prompt enhancer to use Pi AI's compat completion entrypoint so
   it works with Pi 0.80.
+- Moved development and releases to the standalone
+  [`pi-prompt-enhancer`](https://github.com/danchamorro/pi-prompt-enhancer)
+  repository.
 
 ## [1.0.6] - 2026-04-22
 
